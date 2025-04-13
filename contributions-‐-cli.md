@@ -1,4 +1,3 @@
-```markdown
 # Developer CLI Instructions
 
 ## Step 1: Update the Develop Branch
