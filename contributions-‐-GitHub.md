@@ -1,4 +1,3 @@
-```markdown
 # GitHub Website Instructions
 
 ## Step 1: Navigate to the Repository
