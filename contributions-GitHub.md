@@ -5,13 +5,26 @@ Log in to GitHub and open your repository page.
 
 ## Step 2: Create a New Branch
 - Click the branch dropdown (it typically shows "develop" by default).
-- Type your new branch name (e.g., `feature/your-feature-name`) in the search box.
-- Click **"Create branch: feature/your-feature-name"**.
+- Type your new branch name (e.g., `Mike/create-account-CRUD-routes`) in the search box.
+- Click **"Create branch: name/your-feature-name"**.
+- All branches should be names "username/action-'feature-name'" to make code review simple
+  - examples:
+    mike/create-account-CRUD-routes
+    francine/edit-homepage
+    howard/remove-error-modal
+- No branch should edit multiple features at once
+  - adding a page should be a single pull request so creating an account editing form and a navbar would be two requests like: "mike/create-account-edit-form" and "mike/create-navbar", not one branch with both edits
+  - No two branches should be working on the same feature at the same time
 
 ## Step 3: Edit Code and Commit Changes
-- Use GitHub’s file editor by clicking the pencil icon on a file.
-- Make your changes.
-- Scroll down, add a commit message, and choose “Commit directly to `feature/your-feature-name`.”
+- Open your project folder in VSCode.
+- Make your changes locally using VSCode.
+- Open your terminal and navigate to your project directory.
+- Stage and push your changes with:
+  ```bash
+  git add .
+  git commit -m "descriptive message"
+  git push
 
 ## Step 4: Submit a Pull Request (PR)
 - Click on the **"Pull requests"** tab in your repository.
