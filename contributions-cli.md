@@ -27,10 +27,8 @@ git push -u origin feature/your-feature-name
 ```
 
 ## Step 5: Create a Pull Request (PR)
-Option 1: Using the GitHub CLI (if installed):
+Using the GitHub CLI (if installed):
 ```bash
 gh pr create --base develop --head feature/your-feature-name --title "Feature: your feature name" --body "Description of the feature and related changes."
-```
-Option 2: Open your repository in your browser to create the PR manually.
 ```
 ```
