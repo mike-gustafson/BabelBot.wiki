@@ -10,7 +10,7 @@ git pull origin develop
 ## Step 2: Create a New Feature Branch
 Create and switch to a new feature branch (use a descriptive name):
 ```bash
-git checkout -b feature/your-feature-name
+git checkout -b user/action-your-feature-name
 ```
 
 ## Step 3: Develop Your Feature
@@ -23,7 +23,7 @@ git commit -m "Add new feature: brief description of changes"
 ## Step 4: Push Your Feature Branch to GitHub
 Push your new branch to the remote repository:
 ```bash
-git push -u origin feature/your-feature-name
+git push -u origin user/action-your-feature-name
 ```
 
 ## Step 5: Create a Pull Request (PR)
